@@ -1,0 +1,9 @@
+version: 2
+
+sources:
+  - name: bronze
+    database: workspace
+    schema: bronze
+    tables:
+      - name: contratacoes_publicacao
+      - name: contratacoes_proposta

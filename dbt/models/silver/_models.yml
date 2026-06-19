@@ -1,0 +1,22 @@
+version: 2
+
+models:
+  - name: stg_contratacoes
+    description: "Contratacoes historicas (publicacao), limpas e deduplicadas."
+    columns:
+      - name: numero_controle_pncp
+        tests: [unique, not_null]
+      - name: uf
+        tests: [not_null]
+      - name: modalidade_id
+        tests: [not_null]
+
+  - name: stg_proposta
+    description: "Contratacoes com proposta em aberto (oportunidades), limpas e deduplicadas."
+    columns:
+      - name: numero_controle_pncp
+        tests: [unique, not_null]
+      - name: uf
+        tests: [not_null]
+      - name: modalidade_id
+        tests: [not_null]

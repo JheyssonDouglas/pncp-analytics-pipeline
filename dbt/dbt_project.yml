@@ -1,0 +1,14 @@
+name: 'pncp_analytics'
+version: '1.0.0'
+profile: 'pncp_analytics'
+
+model-paths: ["models"]
+
+models:
+  pncp_analytics:
+    silver:
+      +schema: silver
+      +materialized: table
+    gold:
+      +schema: gold
+      +materialized: table
